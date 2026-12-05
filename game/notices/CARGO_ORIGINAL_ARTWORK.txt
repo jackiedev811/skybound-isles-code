@@ -1,0 +1,6 @@
+Original Skybound Isles artwork, generated specifically for this project.
+Albedo, normal and ORM maps are authored geometric paint/panel/material masks.
+No photograph pixels, scanned aircraft skins or third-party model assets are used.
+Manufacturer/operator photos are visual references only, excluded from this folder.
+Markings are a visual interpretation, not a licensed exact operational replica.
+The artwork does not imply manufacturer or military endorsement or certification.

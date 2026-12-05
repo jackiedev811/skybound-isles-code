@@ -1,0 +1,2 @@
+extends RefCounted
+const CONTRACT_SHA256="19a1ef8096738018bea28554e6cec208ef84209df859adbacc3d5de0494ae1ba"

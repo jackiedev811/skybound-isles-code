@@ -1,0 +1,49 @@
+Original Skybound Isles v0.3 material assets
+
+All PNG files in this directory are original procedural textures created for this
+project. They contain no downloaded photographs, third-party aircraft artwork,
+real aircraft trademarks, or imagery from another flight simulator.
+
+powder_coat, paint, rubber, fabric: deterministic stochastic micrograin and
+original tangent-space normal maps, 256x256 each.
+asphalt, concrete: deterministic aggregate/material-value variations, 512x512.
+broadleaf: original layered elliptical leaf-cluster silhouette, 512x512 RGBA.
+
+The landscape is real 3D geometry. Its shader has vertex-normal smoothing and
+multi-scale ground color breakup. Water uses the matching authored terrain
+height field to tint shallow water and shoreline foam. Broadleaf trees use three
+crossed, alpha-cutout textured cards per canopy, batched into a MultiMesh.
+
+The three cockpit instrument screens share one 1536x512 2D live SubViewport.
+Original vector graphics are drawn in instrument_display.gd at ~8 Hz only when
+the interior is visible. Values come from live simulation telemetry; no torque,
+EGT, temperature, or weather-radar values are fabricated. Heading/DCT indication
+is a reference/navigation display, not a georeferenced terrain map.
+
+The selected AI-generated first concept is an aspirational composition reference.
+It is not an in-game screenshot, and no concept image is used as a 3D background.
+Actual Android GPU performance and visual quality still require device testing.
+
+Focused Pelican scenery pass:
+- coastal_terrain.gdshader: metre-scaled grass, meadow, slope-driven weathered
+  rock, low shoreline sand. It never displaces or changes collision geometry.
+- coastal_water.gdshader: terrain-derived shallow tint, moving wash/ripples with
+  screen-space anti-alias fade. Ocean direct specular is deliberately disabled
+  in Compatibility to avoid clipped white horizon bands found in native QA.
+- cloud_volume.gdshader: softly faded real sphere volumes, 60 bounded puffs in
+  the archipelago, without shadow casting. This uses blended transparency and
+  still requires target-device GPU testing.
+- Original pitched roofs, octagonal tower, hillside building foundations and
+  muted sunlit palette. Trees and scrub are alpha-cutout meshes in 1.2 km
+  spatial batches, capped at 1,050 broadleaf trees and 420 scrub instances.
+
+No downloaded, generated-AI, paid, photographic, or third-party scenery assets
+were used for this pass. All material shaders and mesh geometry are original
+project code. The selected concept remains a visual direction, not achieved
+photorealism; visible terrain geometry remains a coarse 75 m contact mesh.
+
+Later PBR revision (2026-10-02):
+The PNGs in this directory remain original. The current terrain/runway and
+Pelican sky also use separately licensed CC0 photo-based maps under
+../cc0/polyhaven/. See that directory's README and SOURCE_MANIFEST.json. The
+earlier procedural-only pass described above is archived as Candidate A.

@@ -1,0 +1,12 @@
+--- a/aircraft_visuals/real_turboprop_aircraft.gd
++++ b/aircraft_visuals/real_turboprop_aircraft.gd
+@@ -1398,7 +1398,9 @@
+ 			_source082_instances[group]=replacement.instance
+ 	for group: String in ["aileron_left", "aileron_right"]:
+ 		var key := reference + ":" + group
++		var baked_aileron_ids: Dictionary = {"atr42_600:aileron_left":"136e83f419015e7f877e6138d487a9056352f743c5330730db551328a4ed4a42","atr42_600:aileron_right":"65e7a346d928c262313605ef8c8813fbe6a8b5d242602ee37973c45500aaa84e","atr72_600f:aileron_left":"c030345d4300943a34ca9a93f87e23cbb5f7e92e29575520947238c0c4b668f9","atr72_600f:aileron_right":"ba184bcd493d959409a44bbef272709e3d208228bed41e0945e0d872a545703c"}
+ 		if not ATR_AILERON_NOSE_PINS_1124.has(key): continue
++		if baked_aileron_ids.has(key) and manifest.exports[group].sha256 == baked_aileron_ids[key]: continue
+ 		if not _atr_aileron_nose_visual1124(_source082_instances[group], key): return "atr_aileron_nose_visual1124:" + group
+ 		error = _check_imported082(_source082_instances[group], manifest.exports[group], group)
+ 		if not error.is_empty(): return error

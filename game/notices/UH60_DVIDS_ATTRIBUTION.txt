@@ -1,0 +1,25 @@
+UH-60M localized tail-root skin photo source
+
+Source: UH-60M Black Hawk, by Sgt. Charlyn Abuyo, U.S. Army
+VIRIN: 260916-A-MX232-1045; September 16, 2026
+https://www.dvidshub.net/image/9957875/uh-60m-black-hawk
+
+The source item is explicitly labelled PUBLIC DOMAIN and credited as an official
+U.S. Army photograph. Only two isolated unmarked paint-surface samples are used.
+They are cropped, approximately illumination-normalized, recolored and fitted
+once to this game's port tail-root. Original fitted seam and rivet relief is
+added separately. No identifiable people, military names, serials, unit marks,
+insignia or logos are included in those photo-derived samples.
+
+Use is subject to the published limitations:
+https://www.dvidshub.net/about/copyright
+
+The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.
+
+The source notice excludes U.S. copyright for official federal-employee works,
+but is not a blanket grant of third-party intellectual-property, privacy,
+publicity or trademark rights. It prohibits implied endorsement. The item label
+and source credit were checked October 3, 2026. Foreign copyright status is not
+independently evaluated. This notice must accompany distribution of the derived
+texture. Attribution is retained voluntarily for provenance. The full source
+photograph and other observational references remain outside runtime assets.

@@ -1,0 +1,42 @@
+Poly Haven CC0 PBR material assets — imported 2026-10-02
+
+The files in this directory are downloaded texture/HDR assets, not executable
+software. They are redistributed under Creative Commons CC0 1.0 Universal.
+Poly Haven explicitly allows commercial use, modification and redistribution:
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Selected material sources:
+Leafy Grass — Charlotte Baglioni
+https://polyhaven.com/a/leafy_grass
+Physical width: 2 metres. Diffuse, OpenGL normal and roughness, 1024 x 1024.
+
+Aerial Rocks 04 — Rob Tuytel
+https://polyhaven.com/a/aerial_rocks_04
+Physical width: 80 metres. Diffuse, OpenGL normal and roughness, 1024 x 1024.
+
+Asphalt 02 — Rob Tuytel
+https://polyhaven.com/a/asphalt_02
+Physical width: 3 metres. Diffuse, OpenGL normal and roughness, 1024 x 1024.
+
+Sunflowers (Pure Sky) — Sergej Majboroda (original), Jarod Guest (sky edits)
+https://polyhaven.com/a/sunflowers_puresky
+2048 x 1024 Radiance HDR. Sky and clouds only, no photographic landscape.
+This is an environment lighting/sky resource, not a gameplay scene backdrop.
+
+SOURCE_MANIFEST.json records the exact official download URLs, unmodified file
+sizes and SHA-256 checksums. Assets were obtained directly from dl.polyhaven.org.
+No Poly Haven thumbnails, preview renders, website graphics or logos are shipped.
+
+Rendering budget:
+Nine 1K texture maps and one 2K HDR, ~13.2 MiB on disk before engine imports.
+Mipmapped anisotropic sampling for terrain and runway maps. No parallax,
+tessellation, displacement, new geometry or expanded foliage counts. Target
+Android texture compression and frame rate still require actual device testing.
+At worst, nine uncompressed RGBA8 1K maps with mipmaps are ~48 MiB; HDR/sky cubemap
+adds further memory. Do not equate compressed APK size with runtime GPU memory.
+
+Our code applies restrained tint/normal strength at runtime. Source image bytes
+are unchanged. The terrain/contact height field and protected approaches remain
+unchanged. This material pass does not provide authored cliff geometry or a
+production airport building set, and does not claim to match the concept photo.

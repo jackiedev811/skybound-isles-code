@@ -1,0 +1,1 @@
+Original project artwork authored 2026-10-03. No photograph pixels, third-party logos, airline names or third-party 3D assets used. Observation sources documented in qa/all-aircraft-photo-audit/VIEWED_PHOTO_REGISTER.md. Font rasterization: DejaVu Sans (permissive Bitstream Vera/DejaVu license installed on system). SKYBOUND is fictional in-game livery.

@@ -1,0 +1,5 @@
+Original Skybound Isles fighter surface artwork.
+No third-party photo, decal sheet, downloaded 3D model, or texture asset is included.
+Albedo is sRGB; normal is tangent OpenGL +Y; ORM RGB is AO, roughness, metallic.
+Aircraft-specific layout and colours are authored photo-informed game approximations.
+No official endorsement, manufacturing fidelity, or exact operational marking set is claimed.

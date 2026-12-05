@@ -1,0 +1,51 @@
+extends RefCounted
+## Frozen reviewed stage086 source bytes only. External admission remains HOLD.
+const DATA := {
+  "a320_200": {
+    "manifest_sha256": "678cc82e751eff61424794590818f74deb504e842b2d2c50edb5c9fd2909f525",
+    "mechanics_contract_sha256": "2986f375294c05bd4729e676084908e864c9f87771aadbb4b0f028dbeec9671b",
+    "export_groups": [
+      "fuselage",
+      "wing_left",
+      "wing_right",
+      "tail_vertical",
+      "tail_horizontal",
+      "glazing",
+      "interior",
+      "door_forward_passenger",
+      "door_aft_passenger",
+      "door_forward_service",
+      "door_aft_service",
+      "door_overwing_-1.0_-2.45",
+      "door_overwing_-1.0_-1.38",
+      "door_overwing_1.0_-2.45",
+      "door_overwing_1.0_-1.38",
+      "door_forward_hold",
+      "door_aft_hold",
+      "flap_left_0",
+      "flap_left_1",
+      "aileron_left",
+      "flap_right_0",
+      "flap_right_1",
+      "aileron_right",
+      "elevator_left",
+      "elevator_right",
+      "rudder",
+      "engine_0",
+      "fan_0",
+      "engine_1",
+      "fan_1",
+      "gear_left",
+      "gear_right",
+      "gear_nose",
+      "sidestick_left",
+      "sidestick_right",
+      "throttle_0",
+      "throttle_1"
+    ],
+    "source_blend_path": "design_v06/a320_master089/a320_master088.blend",
+    "source_blend_sha256": "4c27ea86379253eb644b0c19264e34b82646d3348b61ab45a34d722a2227cf07",
+    "exporter_path": "assets/original/a320_master089/a320_200/derive_a320_pod_partition_v1.py",
+    "exporter_sha256": "664da138d1f33b186987824e8ad1ea9783226369b156294ca8bff083bb846e9c"
+  }
+}

@@ -1,0 +1,3 @@
+ORIGINAL FIGHTER EXHAUST EFFECT
+
+The analytic plume and recessed-glow shader/controller were authored for this game. No downloaded flame textures, game assets, photographs or third-party code are embedded. Public aircraft/NASA references informed qualitative appearance only. This is an efficient visual approximation, not a combustion or fluid-dynamics simulation. It reads existing engine/spool/fuel/health/afterburner state without changing forces or fuel.
